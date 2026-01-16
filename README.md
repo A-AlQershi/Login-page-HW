@@ -55,3 +55,6 @@ Ideas for evolving this into a production-ready auth flow:
 - Replace in-memory vars with a proper state model
 - Improve accessibility: labels, aria-live regions for messages, and keyboard navigation
 - Enhance security on a real backend: hashing, sessions/JWT, CSRF protection, rate limiting
+
+## Product link
+<https://a-alqershi.github.io/Login-page-HW/>
